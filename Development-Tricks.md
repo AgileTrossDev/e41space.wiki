@@ -1,5 +1,5 @@
 
-##Send an E-mail##
+## Send an E-mail
 Snippet of code to send e-mail. Requires loading your flask-mail environment first.
 
 ```
