@@ -1,0 +1,12 @@
+
+##Send an E-mail##
+Snippet of code to send e-mail. Requires loading your flask-mail environment first.
+
+```
+from flask_mail import Message
+from app import mail
+msg = Message('test subject', sender=app.config['ADMINS'][0], recipients=['your-email@example.com'])
+msg.body = 'text body'
+msg.html = '<h1>HTML body</h1>'
+mail.send(msg)
+```
