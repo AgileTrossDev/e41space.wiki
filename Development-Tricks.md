@@ -1,4 +1,12 @@
 
+## JSON Web Token
+JWT Token used for verification
+```
+import jwt
+token = jwt.encode({'a': 'b'}, 'my-secret', algorithm='HS256')
+jwt.decode(token, 'my-secret', algorithms=['HS256'])
+```
+
 ## Send an E-mail
 Snippet of code to send e-mail. Requires loading your flask-mail environment first.
 
