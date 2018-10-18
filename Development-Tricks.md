@@ -1,4 +1,10 @@
 
+## Adding new Flask Extention
+* Initialized new like Flask extensions in `app/__init__.py`
+
+
+
+
 ## JSON Web Token
 JWT Token used for verification
 ```
