@@ -1,5 +1,7 @@
+So, I'm still learning all of this stuff, so this is where I'm stashing some reminders and recipes.
 
-## Adding new Flask Extention
+## Adding new Flask Extension
+* Add the new extension to requirements.in, pip-compile, and then pip install
 * Initialized new like Flask extensions in `app/__init__.py`
 
 
